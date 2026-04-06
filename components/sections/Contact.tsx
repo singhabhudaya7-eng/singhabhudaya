@@ -36,14 +36,14 @@ export function Contact() {
                     className="flex flex-wrap justify-center gap-6"
                 >
                     <a
-                        href="mailto:example@example.com"
+                        href="mailto:singhabhudaya7@gmail.com"
                         className="group flex items-center justify-center gap-3 rounded-full border border-white/20 bg-white/5 px-6 py-3 shadow-sm transition-colors hover:border-white hover:bg-white/10"
                     >
                         <Mail className="h-5 w-5 text-gray-400 group-hover:text-white" />
                         <span className="font-semibold text-gray-300 group-hover:text-white">Email Me</span>
                     </a>
                     <a
-                        href="https://linkedin.com/in/abhudayasingh"
+                        href="https://www.linkedin.com/in/abhudaya-singh-675b461b9/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="group flex items-center justify-center gap-3 rounded-full border border-white/20 bg-white/5 px-6 py-3 shadow-sm transition-colors hover:border-white hover:bg-white/10"
@@ -52,7 +52,7 @@ export function Contact() {
                         <span className="font-semibold text-gray-300 group-hover:text-white">LinkedIn</span>
                     </a>
                     <a
-                        href="https://github.com/Abhudaya-Singh"
+                        href="https://github.com/singhabhudaya7-eng"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="group flex items-center justify-center gap-3 rounded-full border border-white/20 bg-white/5 px-6 py-3 shadow-sm transition-colors hover:border-white hover:bg-white/10"

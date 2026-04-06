@@ -7,30 +7,30 @@ import { ExternalLink, Github } from "lucide-react";
 
 const products = [
     {
-        title: "Enflo Revive",
-        description: "Battery out-of-warranty upgrade and device revival platform. Prolonging hardware lifespans through custom power systems.",
+        title: "Balance Pro",
+        description: "Advanced battery management and device revival platform. Optimizing hardware lifespan through intelligent power systems.",
         tech: ["Hardware", "React", "Supabase", "Battery Management"],
-        link: "#",
+        link: "https://semacolabs.com",
         github: null,
     },
     {
         title: "Freight Price Engine",
         description: "Logistics shipment comparison system consolidating multiple transporter API pricing matrices into a unified dashboard.",
         tech: ["Next.js", "Node", "Python", "API Integration"],
-        link: "#",
+        link: "https://freightcompare.ai",
         github: "#",
+    },
+    {
+        title: "Read Your Way",
+        description: "An innovative open-source reading platform designed for a personalized and enhanced digital reading experience.",
+        tech: ["React", "Netlify", "UI/UX"],
+        link: "https://readyourway.netlify.app",
+        github: null,
     },
     {
         title: "RetroPie Handheld Console",
         description: "Custom designed and 3D printed Raspberry Pi handheld gaming system with integrated battery management and custom LCD driver.",
         tech: ["Raspberry Pi", "Fusion360", "Linux", "Electronics"],
-        link: null,
-        github: "#",
-    },
-    {
-        title: "360° Surveillance Camera",
-        description: "ESP32 based 360-degree camera streaming system designed for low-latency live video feeds over local networks.",
-        tech: ["ESP32", "C++", "WebSockets", "Embedded"],
         link: null,
         github: "#",
     },
